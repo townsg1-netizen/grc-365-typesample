@@ -104,43 +104,29 @@ body {
         width: 100%;
 		background: white;
 		margin: 0 auto;
-	} h1 {
-		font: normal 65pt/.5em "HV Grande", serif;
-		text-align: center;
-		margin: 0x;
-	} p1 {
-		font: 35pt/1.1em "TNR" serif;
-		text-align: left;
-		margin: 0x;
-		color: white;
-	} p {
-		font: italic 28pt/1.1em "Raleway" sans-serif;
-		text-align: left;
-		margin: 0x;
-	} h3 {
-		font: 30pt/1.1em "Bebas" sans-serif;
-		text-align: left;
-		margin: 0x;
-	} h4 {
-		font: 30pt/1.1em "Lemon Milk" sans-serif;
-		text-align: left;
-		margin: 0x;
-	} h5 {
-		font: 30pt/1.1em "Coco" sans-serif;
-		text-align: left;
-		margin: 0x;
-	} h6 {
-		font: 30pt/1.1em "Rain Check" serif;
-		text-align: left;
-		margin: 0x;
-	} h7 {
-		font: 30pt/1.1em "Dreaming" serif;
-		text-align: left;
-		margin: 0x;
-	} h8 {
-		font: 30pt/1.1em "Mont" serif;
-		text-align: left;
-		margin: 0x;
+} h1 {
+  font: normal 65pt/1.1em "HV Grande", serif;
+  text-align: center;
+  margin: 0;
+}
+ .intro-text {
+  font: 35pt/1.1em "TNR", serif;
+  text-align: left;
+  margin: 0;
+  color: white;
+}
+.card-label {
+  font: italic 20pt/1.1em "Raleway", sans-serif;
+  text-align: left;
+  margin: 0;
+}
+.font-bebas { font: 45pt/1.1em "Bebas", sans-serif; text-align: left; margin: 0; }
+.font-lemon { font: 25pt/1.1em "Lemon Milk", sans-serif; text-align: left; margin: 0; }
+.font-coco  { font: 30pt/1.1em "Coco", sans-serif; text-align: left; margin: 0; }
+.font-rain  { font: 22pt/1.1em "Rain Check", serif; text-align: left; margin: 0; }
+.font-dream { font: 30pt/1.1em "Dreaming", serif; text-align: left; margin: 0; }
+}
+.font-dream { font: 30pt/1.1em "Mont", serif; text-align: left; margin: 0; }	
 	}
 </style>
 <body>
@@ -154,38 +140,40 @@ body {
     </header>
 
     <section class="solid-box">
-      <p1>The best fonts for easy to read, large amounts of text are serif fonts due to their detailed designs and easily identifiable charateristics. I find these style fonts to look the best when accompanied with a serif title font as shown in this example. Serif fonts like Times New Roman may be commonly used, but they always get the job done. </p1>
+      <p class="intro-text">The best fonts for easy to read, large amounts of text are serif fonts due to their detailed designs and easily identifiable charateristics. I find these style fonts to look the best when accompanied with a serif title font as shown in this example. Serif fonts like Times New Roman may be commonly used, but they always get the job done. Even though their main purpose is for easy reading, a lot of serif fonts are perfect for display use.</p>
+	<br>
+	<p class="intro-text">Sans Serif fonts are the opposite of serif fonts and tend to be better for smaller amounts of text and sleek displays. While most people don't prefer to read long texts in san-serif fonts, there are some that are also commonly used for articles and text. My favorite use of a san-serif font is pairing it in all caps with a display, serif font.</p>
     </section>
 
     <section class="three-columns">
-      <div class="text-box">
-        <h3>BEBAS NEUE</h3>
-        <p>SANS SERIF FONT</p>
-      </div>
-      <div class="text-box">
-        <h4>LEMON MILK</h4>
-        <p>SANS SERIF FONT</p>
-      </div>
-      <div class="text-box">
-        <h5>COCO</h5>
-        <p>SANS SERIF FONT</p>
-      </div>
-    </section>
+  <div class="text-box">
+    <h3 class="font-bebas">BEBAS NEUE</h3>
+    <p class="card-label">SANS SERIF FONT</p>
+  </div>
+  <div class="text-box">
+    <h3 class="font-lemon">LEMON MILK</h3>
+    <p class="card-label">SANS SERIF FONT</p>
+  </div>
+  <div class="text-box">
+    <h3 class="font-coco">COCO</h3>
+    <p class="card-label">SANS SERIF FONT</p>
+  </div>
+</section>
 <br>
 <section class="three-columns">
-      <div class="text-box">
-        <h6>RAIN CHECK</h6>
-        <p>SERIF FONT</p>
-      </div>
-      <div class="text-box">
-        <h7>LEMON MILK</h7>
-        <p>SERIF FONT</p>
-      </div>
-      <div class="text-box">
-        <h8>Mont</h8>
-        <p>SERIF FONT</p>
-      </div>
-    </section>
+  <div class="text-box">
+    <h3 class="font-rain">RAIN CHECK</h3>
+    <p class="card-label">SERIF FONT</p>
+  </div>
+  <div class="text-box">
+    <h3 class="font-dream">DREAMING</h3>
+    <p class="card-label">SERIF FONT</p>
+  </div>
+  <div class="text-box">
+    <h3 class="font-mont">Mont</h3>
+    <p class="card-label">SERIF FONT</p>
+  </div>
+</section>
   </div>
 </div>
 </body>
