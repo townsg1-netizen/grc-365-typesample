@@ -27,7 +27,7 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  height: 350px; /* Adjust height to match how much image you want visible */
+  height: 100vh; /* Adjust height to match how much image you want visible */
   background-image: url('fixedimage.jpg'); /* Replace with your image path */
   background-size: cover;
   background-position: center;
@@ -39,7 +39,7 @@ body {
   position: relative;
   z-index: 2; /* Places this layer on top of the fixed image */
   margin-top: 350px; /* Must match the height of .fixed-bg */
-  background-color: #f4f4f4; /* Solid color covers the image as it scrolls up */
+  background-color: transparent; /* Solid color covers the image as it scrolls up */
   padding: 40px 20px;
 }
 
