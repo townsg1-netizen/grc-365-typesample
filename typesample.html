@@ -9,7 +9,9 @@
 		font-family: Raleway;
 		src: url("raleway.ttf");
 		font-family: HV Regular;
-	src: url("hvregular.ttf"); }
+	    src: url("hvregular.ttf"); 
+	    font-family: HV Grande;
+	    src: url("hvgrande.ttf");}
 {
   box-sizing: border-box;
   margin: 0;
@@ -18,41 +20,33 @@
 
 body {
   font-family: Raleway, sans-serif;
-  background-color: #f4f4f4; /* Page background behind the sliding boxes */
+  background-color: #f4f4f4; 
 }
-
-/* 1. Fixed Top Background Image */
 .fixed-bg {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 100vh; /* Adjust height to match how much image you want visible */
-  background-image: url('fixedimage.jpg'); /* Replace with your image path */
+  height: 100vh; 
+  background-image: url('fixedimage.jpg');
   background-size: cover;
   background-position: center;
-  z-index: 1; /* Keeps the image behind the scrolling content */
+  z-index: 1; 
 }
-
-/* 2. Content Wrapper that slides up over the image */
 .scrolling-content {
   position: relative;
-  z-index: 2; /* Places this layer on top of the fixed image */
+  z-index: 2; 
   margin-top: 350px; /* Must match the height of .fixed-bg */
-  background-color: transparent; /* Solid color covers the image as it scrolls up */
+  background-color: transparent; 
   padding: 40px 20px;
 }
-
-/* Title Section */
 .title-box {
-  max-width: 900px;
+  max-width: 80%;
   margin: 0 auto 30px auto;
   padding: 20px;
   background-color: #ffffff;
   text-align: center;
 }
-
-/* Box with solid color and text */
 .solid-box {
   width: 100%;
   height: 400px;
@@ -86,7 +80,7 @@ body {
   <div class="scrolling-content">
     
     <header class="title-box">
-      <h1>TITLE</h1>
+      <h1>my Favorite fonts</h1>
     </header>
 
     <section class="solid-box">
