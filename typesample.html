@@ -1,0 +1,114 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>typesample</title>
+</head>
+<style>
+@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+	src: url("hvregular.ttf"); }
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Raleway, sans-serif;
+  background-color: #f4f4f4; /* Page background behind the sliding boxes */
+}
+
+/* 1. Fixed Top Background Image */
+.fixed-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 350px; /* Adjust height to match how much image you want visible */
+  background-image: url('fixedimage.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  z-index: 1; /* Keeps the image behind the scrolling content */
+}
+
+/* 2. Content Wrapper that slides up over the image */
+.scrolling-content {
+  position: relative;
+  z-index: 2; /* Places this layer on top of the fixed image */
+  margin-top: 350px; /* Must match the height of .fixed-bg */
+  background-color: #f4f4f4; /* Solid color covers the image as it scrolls up */
+  padding: 40px 20px;
+}
+
+/* Title Section */
+.title-box {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Box with solid color and text */
+.solid-box {
+  width: 100%;
+  height: 400px;
+  margin: 0 auto 30px auto;
+  padding: 40px;
+  background-color: #d9e2ec; /* Your solid box color */
+  color: #102a43;
+}
+.three-columns {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.text-box {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+} #page {
+        width: 100%;
+		background: white;
+		margin: 0 auto;
+}
+</style>
+<body>
+<div id="page">
+	<div class="fixed-bg"></div>
+
+  <div class="scrolling-content">
+    
+    <header class="title-box">
+      <h1>TITLE</h1>
+    </header>
+
+    <section class="solid-box">
+      <p>Box with solid color and text. Add your main description or introduction here.</p>
+    </section>
+
+    <section class="three-columns">
+      <div class="text-box">
+        <h3>Box 1</h3>
+        <p>Text content here.</p>
+      </div>
+      <div class="text-box">
+        <h3>Box 2</h3>
+        <p>Text content here.</p>
+      </div>
+      <div class="text-box">
+        <h3>Box 3</h3>
+        <p>Text content here.</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>
